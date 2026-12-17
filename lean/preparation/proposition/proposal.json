@@ -1,0 +1,94 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Thompson's group F",
+      "id": "ambient",
+      "lean_fragment": "abbrev ThompsonF := PresentedGroup thompsonRelations",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Every subgroup",
+      "id": "all",
+      "lean_fragment": "∀ H : Subgroup ThompsonF",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "elementary amenable",
+      "id": "class",
+      "lean_fragment": "elementaryAmenable H",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "or else contains a subgroup isomorphic to F",
+      "id": "copy",
+      "lean_fragment": "∃ f : ThompsonF →* H, Function.Injective f",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-75bdf22ce581835f9e7a09bf44fc73af5b1592c1",
+  "reading": {
+    "en": {
+      "contribution": "This would characterize the subgroups of F that avoid copies of F by how they can be built from finite and abelian groups.",
+      "credit": "The Kourovka Notebook credits M. Brin and M. Sapir. M. C. B. Zaremsky contributed the entry. Bleak, Brin and Moore discuss the broader conjecture for piecewise linear homeomorphisms of the interval.",
+      "motivation": "Which subgroups of F contain no subgroup isomorphic to F?",
+      "statement": "Every subgroup $H$ of Thompson's group $F$ is elementary amenable or contains a subgroup isomorphic to $F$.",
+      "title": "The Brin and Sapir conjecture for subgroups of Thompson’s group F"
+    },
+    "zh": {
+      "contribution": "若猜想成立，就能用从有限群和阿贝尔群构造群的方式，刻画 F 中不含 F 副本的所有子群。",
+      "credit": "《考罗夫卡笔记》将猜想归于 M. Brin 和 M. Sapir，条目由 M. C. B. Zaremsky 提供。Bleak、Brin 和 Moore 还讨论了区间分段线性自同胚群的更一般版本。",
+      "motivation": "F 的哪些子群不含与整个 F 同构的子群？",
+      "statement": "Thompson 群 $F$ 的每个子群 $H$ 都是初等可和群，或含有一个与 $F$ 同构的子群。",
+      "title": "Thompson 群 F 的非初等可和子群都含有 F 的副本吗？"
+    }
+  },
+  "repository": "lean4human/L4H-20261217-101032-1B09-ThompsonSubgroupDichotomy",
+  "review_scope": {
+    "boundary_cases": "The subgroup can be trivial or equal to F. There is no finite generation, finite index or normality assumption.",
+    "correspondence": {
+      "conclusion": "Every subgroup $H$ of Thompson's group $F$ is elementary amenable or contains a subgroup isomorphic to $F$.",
+      "correspondence": "Pulling membership back along injective maps handles subgroups and isomorphisms. Surjective maps give quotients and express extensions via the kernel and the image. An inclusion-directed family of subgroups covering every element gives a directed union. An injective homomorphism into H has image a copy of F, and an isomorphism onto a subgroup of H gives such a map.",
+      "definitions": "The generator y commutes with x y x⁻² and x² y x⁻³. The predicate for elementary amenability quantifies over every class with the stated closure properties. Membership in every such class is membership in the least one.",
+      "hypotheses": "All subgroups are allowed, including infinitely generated ones. The elementary amenable groups form the least class containing finite and abelian groups and closed under taking subgroups, quotients, extensions and directed unions.",
+      "reviewer": "site-review-z4rRK4NtNsmLr75iocpFJmL6-MhWuE6DKLUaQTDp04k",
+      "scope": "The ambient group is F itself. The broader conjecture for the full group of orientation preserving piecewise linear interval homeomorphisms is not required.",
+      "source_statement": "Conjecture: Every subgroup of Thompson's group F is either elementary amenable or else contains a subgroup isomorphic to F."
+    },
+    "dependencies": "Mathlib PresentedGroup, free groups, subgroups and group homomorphisms.",
+    "domains": "All subgroups of the group on x and y with the two commutation relations in Corwin et al.",
+    "nonvacuity": "The trivial subgroup is finite. The whole group contains its identity image.",
+    "preparer": "site-publication-75bdf22ce581835f9e7a09bf44fc73af5b1592c1",
+    "reviewer": "site-review-z4rRK4NtNsmLr75iocpFJmL6-MhWuE6DKLUaQTDp04k",
+    "source_sha256": "6367b30a4614ad81cb71426352d9a6f39b385eeebe70601115e7a2f4c8164a30",
+    "target_digest": "77be30803fc7d245a06b72f2a15335af3c0b49d4f4073cf6c7a0c262707d9302"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "M. Brin",
+      "M. Sapir"
+    ],
+    "locator": "Kourovka Notebook Problem 21.144, canonical problem record, line 1, statement.text, version 1",
+    "path": "README.md",
+    "prior_credit": "The Kourovka Notebook credits M. Brin and M. Sapir. M. C. B. Zaremsky contributed the entry. Bleak, Brin and Moore discuss the broader conjecture for piecewise linear homeomorphisms of the interval.",
+    "revision": "75bdf22ce581835f9e7a09bf44fc73af5b1592c1",
+    "sha256": "6367b30a4614ad81cb71426352d9a6f39b385eeebe70601115e7a2f4c8164a30"
+  },
+  "source_digest": "6367b30a4614ad81cb71426352d9a6f39b385eeebe70601115e7a2f4c8164a30",
+  "sources": {
+    "README.md": {
+      "sha256": "6367b30a4614ad81cb71426352d9a6f39b385eeebe70601115e7a2f4c8164a30"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.GroupTheory.PresentedGroup\n\ndef thompsonRelations : Set (FreeGroup Bool) :=\n  let x : FreeGroup Bool := FreeGroup.of false\n  let y : FreeGroup Bool := FreeGroup.of true\n  let comm := fun u v : FreeGroup Bool => u * v * u⁻¹ * v⁻¹\n  {comm y (x * y * (x ^ 2)⁻¹), comm y (x ^ 2 * y * (x ^ 3)⁻¹)}\n\nabbrev ThompsonF := PresentedGroup thompsonRelations\n\ndef elementaryAmenable (G : Type) [Group G] : Prop :=\n  ∀ C : (K : Type) → [Group K] → Prop,\n    (∀ (K : Type) [Group K], Finite K → C K) →\n    (∀ (K : Type) [Group K], (∀ a b : K, a * b = b * a) → C K) →\n    (∀ (K L : Type) [Group K] [Group L] (f : K →* L),\n      Function.Injective f → C L → C K) →\n    (∀ (K L : Type) [Group K] [Group L] (f : K →* L),\n      Function.Surjective f → C K → C L) →\n    (∀ (K L : Type) [Group K] [Group L] (f : K →* L),\n      Function.Surjective f → C f.ker → C L → C K) →\n    (∀ (K : Type) [Group K] (D : Set (Subgroup K)),\n      (∀ A ∈ D, ∀ B ∈ D, ∃ H ∈ D, A ≤ H ∧ B ≤ H) →\n      (∀ x : K, ∃ H ∈ D, x ∈ H) → (∀ H ∈ D, C H) → C K) →\n    C G\n\ndef wishpool_target_prop : Prop :=\n  ∀ H : Subgroup ThompsonF, elementaryAmenable H ∨\n    ∃ f : ThompsonF →* H, Function.Injective f",
+    "state": "preparing",
+    "target_digest": "77be30803fc7d245a06b72f2a15335af3c0b49d4f4073cf6c7a0c262707d9302"
+  },
+  "target_id": "proposition"
+}

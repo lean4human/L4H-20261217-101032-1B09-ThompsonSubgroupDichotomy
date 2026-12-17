@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "交换子写成相反惯例也在两元素交换时且仅在此时等于单位元。",
+      "clause": "ambient",
+      "conclusion": "呈示群对关系的正规闭包取商，恰给出两生成元的 Thompson 群。",
+      "definitions": "布尔型的两元素作为自由群生成元，分别对应呈示中的两个字母。",
+      "dependencies": "1811.11691v1 第 1 页首个呈示中两个群字末尾的幂为负二和负三，均吻合。",
+      "hypotheses": "两条关系分别要求第二个生成元与原文所列的两个群字交换。",
+      "nonvacuity": "两条交换子关系在自由阿贝尔化中均平凡，可满射至秩二自由阿贝尔群。",
+      "quantifiers": "先固定题设的群，所有子群和同构副本均相对于这一个群讨论。",
+      "scope_and_credit": "保留题源的群 F，未替换成整个区间分段线性自同胚群。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "平凡子群和整个群均在量词范围内，分别可用有限性和恒等嵌入。",
+      "clause": "all",
+      "conclusion": "对每个子群分别要求两项中至少一项成立，允许选择随子群而变。",
+      "definitions": "Subgroup 的底类型含继承的群运算，两个结论讨论同一底类型。",
+      "dependencies": "Mathlib 的 Subgroup 无有限性参数，足以表示无限生成的子群。",
+      "hypotheses": "没有另加指数、生成集大小、可解性或几何作用假设。",
+      "nonvacuity": "整个群的阿贝尔化有非平凡像，至少有平凡子群和全群两个例子。",
+      "quantifiers": "全称量化该群的所有子群，未增加有限生成或正规性限制。",
+      "scope_and_credit": "原猜想不限生成元规模，文献中某个有限生成族的结果不代表全部。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "有向性由任意两项有共同上界表达，覆盖单位元排除空族的空真情形。",
+      "clause": "class",
+      "conclusion": "有向子群族覆盖每个元素且各成员在类中时全群也在，得到完整左支。",
+      "definitions": "对所有容许群类取交给出包含有限群与阿贝尔群的最小封闭类。",
+      "dependencies": "1711.10998v2 第 3.4 节列出同样两种基类和四种封闭运算。",
+      "hypotheses": "单射和满射分别给子群与商群封闭，扩张要求核与目标群都在类中。",
+      "nonvacuity": "任意有限群均由第一条基类条件进入，取所有群为类也满足所有封闭性。",
+      "quantifiers": "遍历满足基类与各项封闭性的每个群类，要求所选子群属于每一类。",
+      "scope_and_credit": "保留初等可和的构造性要求，未与一般可和性混为同一属性。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "全群的恒等映射是合格见证，平凡子群不能容纳非平凡群的单射。",
+      "clause": "copy",
+      "conclusion": "若已有同构副本，把同构复合包含映射即得所需同态，故反向也成立。",
+      "definitions": "该同态的像是目标子群中的子群，单射保证原群同构于像。",
+      "dependencies": "2608.17193v1 定理 1.1 从已给单射出发研究像，未直接证明此嵌入存在。",
+      "hypotheses": "只要求到目标子群的单射，不要求满射到整个子群。",
+      "nonvacuity": "所选子群为全群时可以明确取恒等同态，无需预设任何扭曲性。",
+      "quantifiers": "对所选子群存在一个从固定群出发的单射群同态，允许依赖此子群。",
+      "scope_and_credit": "原题只要求包含同构副本，未增强成目标子群自身同构或正规嵌入。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "12924e1a91352f1160bc976e066a8bf2ac7dc0fe913d5226a03114ba6ba4c8c4",
+  "repository": "lean4human/L4H-20261217-101032-1B09-ThompsonSubgroupDichotomy",
+  "reviewer_operation": "site-review-z4rRK4NtNsmLr75iocpFJmL6-MhWuE6DKLUaQTDp04k",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "第 1 行仅有一条全称猜想。按给出的双生成元呈示固定 Thompson 群 F，遍历其所有子群，不限制生成元数。逐项核对初等可和类的生成与封闭条件以及 F 到所选子群的嵌入，两种情形以析取合并，没有另一个要求分类的子问。",
+  "source_digest": "6367b30a4614ad81cb71426352d9a6f39b385eeebe70601115e7a2f4c8164a30",
+  "target_id": "proposition"
+}
