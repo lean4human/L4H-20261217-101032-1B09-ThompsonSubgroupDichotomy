@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-101032-1B09-ThompsonSubgroupDichotomy",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "77be30803fc7d245a06b72f2a15335af3c0b49d4f4073cf6c7a0c262707d9302",
+      "source": {
+        "revision": "75bdf22ce581835f9e7a09bf44fc73af5b1592c1",
+        "path": "README.md",
+        "sha256": "6367b30a4614ad81cb71426352d9a6f39b385eeebe70601115e7a2f4c8164a30",
+        "authors": [
+          "M. Brin",
+          "M. Sapir"
+        ],
+        "locator": "Kourovka Notebook Problem 21.144, canonical problem record, line 1, statement.text, version 1",
+        "prior_credit": "The Kourovka Notebook credits M. Brin and M. Sapir. M. C. B. Zaremsky contributed the entry. Bleak, Brin and Moore discuss the broader conjecture for piecewise linear homeomorphisms of the interval."
+      },
+      "reading": {
+        "en": {
+          "statement": "Every subgroup $H$ of Thompson's group $F$ is elementary amenable or contains a subgroup isomorphic to $F$.",
+          "title": "The Brin and Sapir conjecture for subgroups of Thompson’s group F",
+          "value": "This would characterize the subgroups of F that avoid copies of F by how they can be built from finite and abelian groups."
+        },
+        "zh": {
+          "statement": "Thompson 群 $F$ 的每个子群 $H$ 都是初等可和群，或含有一个与 $F$ 同构的子群。",
+          "title": "Thompson 群 F 的非初等可和子群都含有 F 的副本吗？",
+          "value": "若猜想成立，就能用从有限群和阿贝尔群构造群的方式，刻画 F 中不含 F 副本的所有子群。"
+        }
+      }
+    }
+  }
 }
